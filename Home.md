@@ -14,4 +14,15 @@ This class requires a deployment target of iOS 6.0 or greater.
 # License
 TYLCopyLabel is provided under the MIT license. See LICENSE file for details.
 # 中文介绍
-TYLCopyLabel是一个带有复制功能的UILabel,它的父类是UILabel,具体实现中用到了自定义UIMenuController 和 UIPasteboard.
+TYLCopyLabel是一个带有复制功能的UILabel,它的父类是UILabel,具体实现中用到了UIPasteboard 和 自定义UIMenuController
+# 演示项目
+查看并运行`TYLCopyLabel.xcodeproj`
+
+<img src="https://github.com/lengain/TYLCopyLabel/blob/master/Demo/Snapshots/Simulator%20Screen%20Shot%202016%E5%B9%B41%E6%9C%8812%E6%97%A5%2015.49.28.png" width="320"> <img src="https://github.com/lengain/TYLCopyLabel/blob/master/Demo/Snapshots/Simulator%20Screen%20Shot%202016%E5%B9%B41%E6%9C%8812%E6%97%A5%2015.49.40.png" width="320"><br/>
+
+# 用法
+import `TYLCopyLabel.h`
+# 项目系统要求
+在iOS6.0及以上系统上使用
+# 证书
+TYLCopyLabel使用 MIT 许可证，详情见 LICENSE 文件
